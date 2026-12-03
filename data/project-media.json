@@ -1,22 +1,8 @@
 {
-  "generatedAt": "2026-12-02T01:22:48.775Z",
+  "generatedAt": "2026-12-03T06:22:54.831Z",
   "user": "FelexHill7",
   "autoTopic": "portfolio-project",
   "media": {
-    "eclass-digest": {
-      "images": [
-        {
-          "src": "https://raw.githubusercontent.com/FelexHill7/eclass-digest/main/docs/sample-digest.png",
-          "alt": "Example digest email",
-          "source": "readme"
-        },
-        {
-          "src": "https://raw.githubusercontent.com/FelexHill7/eclass-digest/main/docs/sample-calendar-email.png",
-          "alt": "Example calendar update email",
-          "source": "readme"
-        }
-      ]
-    },
     "FelexHill7.github.io": {
       "images": [
         {
@@ -38,6 +24,20 @@
           "src": "https://raw.githubusercontent.com/FelexHill7/FelexHill7.github.io/main/public/logos/tsinghua-university.png",
           "alt": "FelexHill7.github.io — tsinghua university",
           "source": "file"
+        }
+      ]
+    },
+    "eclass-digest": {
+      "images": [
+        {
+          "src": "https://raw.githubusercontent.com/FelexHill7/eclass-digest/main/docs/sample-digest.png",
+          "alt": "Example digest email",
+          "source": "readme"
+        },
+        {
+          "src": "https://raw.githubusercontent.com/FelexHill7/eclass-digest/main/docs/sample-calendar-email.png",
+          "alt": "Example calendar update email",
+          "source": "readme"
         }
       ]
     },
